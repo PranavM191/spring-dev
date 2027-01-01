@@ -1,0 +1,5 @@
+to copy project path:
+click on your project name (02-devtools-demo [myFirstApp]) -> right click -> copy path -> absolute path
+
+freshly build your project in case of dependency issues:
+open command prompt -> run - cd path/to/your/project -> mvn clean install -U
